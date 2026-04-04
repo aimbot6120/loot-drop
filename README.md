@@ -22,7 +22,7 @@ npx loot-drop
 
 That's it. The tool scans your local session data, crunches 150+ metrics, and drops 5 PNG trading cards into a `loot-drop/` folder on your Desktop. The whole reveal takes about a minute with a dramatic CLI experience.
 
-**Requirements:** Node >= 20, macOS or Linux. Works with [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [OpenCode](https://github.com/opencode-ai/opencode), and [Codex](https://github.com/openai/codex).
+**Requirements:** Node >= 18, macOS or Linux. Works with [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [OpenCode](https://github.com/opencode-ai/opencode), and [Codex](https://github.com/openai/codex).
 
 ---
 
