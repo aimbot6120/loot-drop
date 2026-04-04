@@ -7,11 +7,11 @@ Think Spotify Wrapped meets Pokemon cards — but for developers using AI coding
 Run one command, get five beautifully rendered trading cards based on your *actual* usage data. Each card captures a different dimension of how you code with AI: your identity, specialization, raw power, legendary moments, and temporal patterns.
 
 <p align="center">
-  <img src="loot-drop/identity.png" width="180" />
-  <img src="loot-drop/specialist.png" width="180" />
-  <img src="loot-drop/power.png" width="180" />
-  <img src="loot-drop/legends.png" width="180" />
-  <img src="loot-drop/temporal.png" width="180" />
+  <img src="https://raw.githubusercontent.com/sakshamsharma/loot-drop/main/loot-drop/identity.png" width="180" alt="Identity Card" />
+  <img src="https://raw.githubusercontent.com/sakshamsharma/loot-drop/main/loot-drop/specialist.png" width="180" alt="Specialist Card" />
+  <img src="https://raw.githubusercontent.com/sakshamsharma/loot-drop/main/loot-drop/power.png" width="180" alt="Power Card" />
+  <img src="https://raw.githubusercontent.com/sakshamsharma/loot-drop/main/loot-drop/legends.png" width="180" alt="Legends Card" />
+  <img src="https://raw.githubusercontent.com/sakshamsharma/loot-drop/main/loot-drop/temporal.png" width="180" alt="Temporal Card" />
 </p>
 
 ## Quick Start
