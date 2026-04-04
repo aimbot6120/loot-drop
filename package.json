@@ -1,6 +1,24 @@
 {
   "name": "loot-drop",
   "version": "1.0.0",
+  "description": "Collectible trading cards generated from your AI coding sessions. Spotify Wrapped meets Pokemon cards for developers using Claude Code, OpenCode, and Codex.",
+  "author": "Saksham Sharma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sakshamsharma/loot-drop"
+  },
+  "keywords": [
+    "cli",
+    "trading-cards",
+    "ai",
+    "claude-code",
+    "opencode",
+    "codex",
+    "developer-tools",
+    "spotify-wrapped",
+    "coding-stats"
+  ],
   "type": "module",
   "bin": {
     "loot-drop": "./dist/index.js"
