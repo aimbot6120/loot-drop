@@ -1,0 +1,39 @@
+{
+  "name": "loot-drop",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "loot-drop": "./dist/index.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target node --external react-devtools-core"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "ink": "^6.8.0",
+    "react": "^19",
+    "@inkjs/ui": "^2",
+    "ink-spinner": "^5",
+    "ink-gradient": "^4",
+    "ink-big-text": "^2",
+    "@anthropic-ai/sdk": "^0.82",
+    "better-sqlite3": "^11",
+    "yaml": "^2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7",
+    "@types/react": "^19",
+    "react-devtools-core": "^7.0.1",
+    "typescript": "^5"
+  }
+}

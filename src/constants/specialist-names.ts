@@ -1,0 +1,48 @@
+import type { SpecialistSubclassName } from '../types/cards';
+
+export const SPECIALIST_NAMES: SpecialistSubclassName[] = [
+  { specialistClass: 'architect', name: 'The Runewright',      flavor: 'Inscribes systems into existence' },
+  { specialistClass: 'architect', name: 'The Artificer',       flavor: 'Crafts living, breathing constructs' },
+  { specialistClass: 'architect', name: 'The Worldforger',     flavor: 'Shapes entire realms from raw materials' },
+  { specialistClass: 'architect', name: 'The Codex Weaver',    flavor: 'Threads logic into tapestries of function' },
+  { specialistClass: 'architect', name: 'The Grand Architect', flavor: 'Classic. Earned. Undeniable.' },
+  { specialistClass: 'architect', name: 'The Vaultbuilder',    flavor: 'Lays foundations others build upon' },
+  { specialistClass: 'architect', name: 'The Spellwright',     flavor: 'Turns intention into structure' },
+  { specialistClass: 'architect', name: 'The Dungeon Maker',   flavor: 'Literal D&D energy — builds the maze' },
+
+  { specialistClass: 'debugger', name: 'The Witch Hunter',    flavor: 'Tracks curses through dark logs' },
+  { specialistClass: 'debugger', name: 'The Inquisitor',      flavor: 'Interrogates every line until it confesses' },
+  { specialistClass: 'debugger', name: 'The Ghoststalker',    flavor: 'Finds bugs that shouldn\'t exist' },
+  { specialistClass: 'debugger', name: 'The Blood Tracker',   flavor: 'Follows the stack trace like a trail' },
+  { specialistClass: 'debugger', name: 'The Exorcist',        flavor: 'Drives out corruption from the codebase' },
+  { specialistClass: 'debugger', name: 'The Hex Breaker',     flavor: 'Specialist in cursed legacy code' },
+  { specialistClass: 'debugger', name: 'The Dungeon Delver',  flavor: 'Goes deepest into the stack' },
+  { specialistClass: 'debugger', name: 'The Bane',            flavor: 'Named after the thing that destroys bugs' },
+
+  { specialistClass: 'strategist', name: 'The Oracle',        flavor: 'Sees outcomes before they happen' },
+  { specialistClass: 'strategist', name: 'The Sage',          flavor: 'Pure knowledge, minimal action' },
+  { specialistClass: 'strategist', name: 'The War Counsel',   flavor: 'Advises before every battle' },
+  { specialistClass: 'strategist', name: 'The Lorekeeper',    flavor: 'Holds all context, all history' },
+  { specialistClass: 'strategist', name: 'The Grand Vizier',  flavor: 'Whispers the right answer to power' },
+  { specialistClass: 'strategist', name: 'The Tactician',     flavor: 'Plans the campaign, not just the fight' },
+  { specialistClass: 'strategist', name: 'The Seer',          flavor: 'Long messages, long vision' },
+  { specialistClass: 'strategist', name: 'The Chronicler',    flavor: 'Documents, plans, then acts' },
+
+  { specialistClass: 'janitor', name: 'The Purifier',         flavor: 'Cleanses code of all corruption' },
+  { specialistClass: 'janitor', name: 'The Tidecaller',       flavor: 'Commands the chaos into order' },
+  { specialistClass: 'janitor', name: 'The Groundskeeper',    flavor: 'Keeps the estate immaculate' },
+  { specialistClass: 'janitor', name: 'The Dustwalker',       flavor: 'Lives in the parts nobody else touches' },
+  { specialistClass: 'janitor', name: 'The Reclaimant',       flavor: 'Recovers what was lost to entropy' },
+  { specialistClass: 'janitor', name: 'The Warden',           flavor: 'Enforces standards nobody else enforces' },
+  { specialistClass: 'janitor', name: 'The Scourge',          flavor: 'Hunts dead code, unused imports, tech debt' },
+  { specialistClass: 'janitor', name: 'The Mender',           flavor: 'Quiet, consistent, indispensable' },
+
+  { specialistClass: 'tester', name: 'The Sentinel',          flavor: 'Nothing ships without their blessing' },
+  { specialistClass: 'tester', name: 'The Arbiter',           flavor: 'Pass or fail — no in between' },
+  { specialistClass: 'tester', name: 'The Truthseeker',       flavor: 'Asserts reality against expectation' },
+  { specialistClass: 'tester', name: 'The Proving Ground',    flavor: 'Every claim must be verified' },
+  { specialistClass: 'tester', name: 'The Wardkeeper',        flavor: 'Guards the boundary between working and broken' },
+  { specialistClass: 'tester', name: 'The Vanguard',          flavor: 'Tests before the battle begins' },
+  { specialistClass: 'tester', name: 'The Doubter',           flavor: 'Healthy skepticism as a superpower' },
+  { specialistClass: 'tester', name: 'The Crucible',          flavor: 'Everything gets tested in fire' },
+];
