@@ -5,6 +5,7 @@
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { homedir } from 'node:os';
 import type { CardAssignment, CardType } from '../types/cards.js';
 import type { UserProfile, NormalizedSession } from '../types/profile.js';
 import type { CardAssets } from '../assets/fetcher.js';
@@ -21,7 +22,7 @@ export async function renderCards(
   // Dynamic import to handle potential loading issues
   const { Resvg } = await import('@resvg/resvg-js');
 
-  const outputDir = join(process.cwd(), 'loot-drop');
+  const outputDir = join(homedir(), 'Desktop', 'loot-drop');
   mkdirSync(outputDir, { recursive: true });
 
   const filePaths: string[] = [];
