@@ -1,6 +1,6 @@
 {
   "name": "loot-drop",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Collectible trading cards generated from your AI coding sessions. Spotify Wrapped meets Pokemon cards for developers using Claude Code, OpenCode, and Codex.",
   "author": "Saksham Sharma",
   "license": "MIT",
@@ -27,7 +27,7 @@
     "dist/"
   ],
   "scripts": {
-    "build": "bun build ./src/index.ts --outdir ./dist --target node --external react-devtools-core"
+    "build": "bun build ./src/index.ts --outdir ./dist --target node --external @resvg/resvg-js --external better-sqlite3 && node -e \"const fs=require('fs');const f='dist/index.js';let s=fs.readFileSync(f,'utf8');s=s.replace(/import devtools from \\\"react-devtools-core\\\";/,'var devtools={initialize(){},connectToDevTools(){}};');fs.writeFileSync(f,s)\""
   },
   "engines": {
     "node": ">=20"
