@@ -1,10 +1,7 @@
 node_modules/
 dist/
 .sisyphus/
-loot-drop/
-sample_images/
 scripts/
-*.png
 .env
 .DS_Store
 scripts/asset-gen/output/

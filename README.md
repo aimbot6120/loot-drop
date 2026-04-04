@@ -70,12 +70,12 @@ Every card is scored independently on a 0–100 scale using **percentile-band in
 
 ### Rarity Tiers
 
-| Tier | Score Range | Cards per Type |
-|------|------------|---------------|
-| **Common** | 0–40 | 8 variants |
-| **Rare** | 40–65 | 6 variants |
-| **Epic** | 65–85 | 4 variants |
-| **Legendary** | 85–100 | 2 variants |
+| Tier                | Score Range | Cards per Type |
+| ------------------- | ----------- | -------------- |
+| **Common**    | 0–40       | 8 variants     |
+| **Rare**      | 40–65      | 6 variants     |
+| **Epic**      | 65–85      | 4 variants     |
+| **Legendary** | 85–100     | 2 variants     |
 
 Each tier has unique card artwork — 20 illustrations per card type, 100 total.
 
@@ -151,27 +151,13 @@ The cards follow standard trading card dimensions (2.5" × 3.5" golden ratio) an
 
 ## Supported Agents
 
-| Agent | Data Source |
-|-------|-----------|
+| Agent                                                      | Data Source                    |
+| ---------------------------------------------------------- | ------------------------------ |
 | [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | `~/.claude/projects/*.jsonl` |
-| [OpenCode](https://github.com/opencode-ai/opencode) | OpenCode JSON sessions |
-| [Codex](https://github.com/openai/codex) | Codex session data |
+| [OpenCode](https://github.com/opencode-ai/opencode)           | OpenCode JSON sessions         |
+| [Codex](https://github.com/openai/codex)                      | Codex session data             |
 
 The tool automatically detects which agents you have installed and merges data from all sources. Minimum 10 sessions required to generate cards.
-
----
-
-## More Sample Cards
-
-<p align="center">
-  <img src="sample_images/1.png" width="200" />
-  <img src="sample_images/5.png" width="200" />
-  <img src="sample_images/3.png" width="200" />
-</p>
-
-<p align="center">
-  <em>Earlier card iterations — Specialist ("The Tool Collector"), Power ("Token Emperor"), and Temporal ("The Night Owl")</em>
-</p>
 
 ---
 
