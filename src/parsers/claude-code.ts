@@ -202,7 +202,7 @@ function processLine(acc: Accumulator, line: ParsedLine): void {
         const cacheRead = usage?.cache_read_input_tokens ?? 0;
         const cacheWrite = usage?.cache_creation_input_tokens ?? 0;
 
-        acc.inputTokens += inTok + cacheRead;
+        acc.inputTokens += inTok;
         acc.outputTokens += outTok;
         acc.cacheReadTokens += cacheRead;
         acc.cacheWriteTokens += cacheWrite;
@@ -210,13 +210,13 @@ function processLine(acc: Accumulator, line: ParsedLine): void {
 
         const existing = acc.modelMap.get(msg.model);
         if (existing) {
-          existing.inputTokens += inTok + cacheRead;
+          existing.inputTokens += inTok;
           existing.outputTokens += outTok;
           existing.cacheReadTokens += cacheRead;
           existing.requestCount++;
         } else {
           acc.modelMap.set(msg.model, {
-            inputTokens: inTok + cacheRead,
+            inputTokens: inTok,
             outputTokens: outTok,
             cacheReadTokens: cacheRead,
             requestCount: 1,

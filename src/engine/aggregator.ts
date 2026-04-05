@@ -157,8 +157,8 @@ export function aggregateProfile(
 
   for (const s of sorted) {
     if (s.durationMinutes > (longestSession?.durationMinutes ?? 0)) longestSession = s;
-    const sessionTokens = s.inputTokens + s.outputTokens;
-    if (sessionTokens > ((maxTokenSession?.inputTokens ?? 0) + (maxTokenSession?.outputTokens ?? 0))) {
+    const sessionTokens = s.inputTokens + s.cacheReadTokens + s.outputTokens;
+    if (sessionTokens > ((maxTokenSession?.inputTokens ?? 0) + (maxTokenSession?.cacheReadTokens ?? 0) + (maxTokenSession?.outputTokens ?? 0))) {
       maxTokenSession = s;
     }
     if (s.userMessageTokens > (maxUserMsgTokensSession?.userMessageTokens ?? 0)) {
@@ -185,9 +185,9 @@ export function aggregateProfile(
     totalCacheWriteTokens += s.cacheWriteTokens * w;
   }
 
-  const totalTokens = totalInputTokens + totalOutputTokens;
-  const cacheHitRate = totalInputTokens > 0
-    ? totalCacheReadTokens / totalInputTokens
+  const totalTokens = totalInputTokens + totalCacheReadTokens + totalOutputTokens;
+  const cacheHitRate = (totalInputTokens + totalCacheReadTokens) > 0
+    ? totalCacheReadTokens / (totalInputTokens + totalCacheReadTokens)
     : 0;
   const outputInputRatio = totalInputTokens > 0 ? totalOutputTokens / totalInputTokens : 0;
 
@@ -216,7 +216,7 @@ export function aggregateProfile(
   const modelTokens = new Map<string, number>();
   for (const s of sorted) {
     for (const mu of s.modelsUsed) {
-      const total = mu.inputTokens + mu.outputTokens;
+      const total = mu.inputTokens + mu.cacheReadTokens + mu.outputTokens;
       modelTokens.set(mu.model, (modelTokens.get(mu.model) ?? 0) + total);
     }
   }
@@ -392,7 +392,7 @@ export function aggregateProfile(
     const idx = Math.min(sMonth - firstMonth, 5);
     if (idx >= 0 && idx < 6) {
       monthlySessionCounts[idx]++;
-      monthlyTokenCounts[idx] += s.inputTokens + s.outputTokens;
+      monthlyTokenCounts[idx] += s.inputTokens + s.cacheReadTokens + s.outputTokens;
     }
   }
 
@@ -465,7 +465,7 @@ export function aggregateProfile(
 
   // ── Max session tokens ──
   const maxSessionTokens = maxTokenSession
-    ? maxTokenSession.inputTokens + maxTokenSession.outputTokens
+    ? maxTokenSession.inputTokens + maxTokenSession.cacheReadTokens + maxTokenSession.outputTokens
     : 0;
 
   return {
@@ -476,7 +476,7 @@ export function aggregateProfile(
     longestSessionDuration: longestSession?.durationMinutes ?? 0,
     longestSessionDate: longestSession?.startedAt ?? new Date(),
     longestSessionTokens: longestSession
-      ? longestSession.inputTokens + longestSession.outputTokens
+      ? longestSession.inputTokens + longestSession.cacheReadTokens + longestSession.outputTokens
       : 0,
     shortestSessionDuration: durations.length > 0 ? Math.min(...durations) : 0,
 

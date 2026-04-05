@@ -7,6 +7,8 @@ import type { PriceEntry } from '../types/engine';
 
 export const PRICING_TABLE: PriceEntry[] = [
   // Claude models
+  { model: 'claude-opus-4-6',   inputPer1M: 15.00, outputPer1M: 75.00,  from: '2025-09-01' },
+  { model: 'claude-sonnet-4-6', inputPer1M: 3.00,  outputPer1M: 15.00,  from: '2025-09-01' },
   { model: 'claude-opus-4',     inputPer1M: 15.00, outputPer1M: 75.00,  from: '2025-05-01' },
   { model: 'claude-sonnet-4',   inputPer1M: 3.00,  outputPer1M: 15.00,  from: '2025-05-01' },
   { model: 'claude-haiku-4-5',  inputPer1M: 0.80,  outputPer1M: 4.00,   from: '2025-04-01' },
